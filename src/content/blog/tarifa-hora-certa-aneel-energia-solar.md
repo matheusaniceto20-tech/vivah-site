@@ -9,7 +9,7 @@ keywords:
   - aneel tarifa por horário
   - tarifa branca hora certa
   - energia solar tarifa horária
-draft: true
+draft: false
 ---
 
 Em 11 de dezembro de 2026, a diretoria da Aneel aprovou a **Tarifa Hora
